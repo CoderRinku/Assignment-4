@@ -3,11 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Job Tracker</title>
+    <title>Job Application Tracker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <div>
-        <h1>Job Tracker</h1>
+<body class="bg-[#f8f9fa] font-sans p-6 md:p-12">
+
+    <div class="max-w-5xl mx-auto">
+        <h1 class="text-3xl font-bold text-[#003366] mb-6">Job Application Tracker</h1>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            
+            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-600 font-medium mb-2">Total</p>
+                <p class="text-3xl font-bold text-[#003366]" id="dash-total">0</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-600 font-medium mb-2">Interview</p>
+                <p class="text-3xl font-bold text-[#10b981]" id="dash-interview">0</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-lg shadow-sm border border-gray-100">
+                <p class="text-sm text-gray-600 font-medium mb-2">Rejected</p>
+                <p class="text-3xl font-bold text-[#ef4444]" id="dash-rejected">0</p>
+            </div>
+
+        </div>
+
     </div>
+
 </body>
 </html>
